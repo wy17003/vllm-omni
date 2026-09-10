@@ -111,6 +111,8 @@ class OmniModelRunnerOutput(ModelRunnerOutput):
     # Keys replaced by the prefix-cache merge for each request. Only those
     # tensors may contain rows from before this step.
     full_payload_prefix_cache_keys: dict[str, frozenset[str]] | None = None
+    # Serialized request generators after P accepts the first token.
+    pd_rng_states: dict[str, bytes] | None = None
 
     @classmethod
     def with_kv_conn_output_only(cls, kv_connector_output: Any) -> "OmniModelRunnerOutput":
