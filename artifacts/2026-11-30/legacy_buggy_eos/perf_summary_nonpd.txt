@@ -1,0 +1,75 @@
+{
+ "lambda": 0.5,
+ "round": "nonpd_perf_l0_5.json",
+ "ok": "40/40",
+ "img_fail": 0,
+ "e2e_p50": 648.17,
+ "e2e_p95": 1191.56,
+ "e2e_max": 1256.12,
+ "ttft_p50": 0.14,
+ "ttft_p95": 0.18,
+ "ttft_max": 0.37,
+ "tpot_p50": 0.0426,
+ "tpot_p95": 0.3118,
+ "ar_toks_sum": 25487,
+ "ar_window": 1292.8,
+ "ar_tput_tok_s": 19.7,
+ "kvreq_p50_s": 0.053,
+ "kvreq_n": 160
+}
+lam=0.5 nonpd_perf_l0_5.json ok=40/40
+  e2e p50/p95/max = 648.17/1191.56/1256.12 s
+  TTFT p50/p95/max = 0.14/0.18/0.37 s
+  TPOT_AR p50/p95 = 0.0426/0.3118 s/tok
+  AR tokens=25487 window=1292.8s tput=19.7 tok/s
+  KVREQ p50=0.053s n=160
+{
+ "lambda": 1.0,
+ "round": "nonpd_perf_l1_0.json",
+ "ok": "40/40",
+ "img_fail": 0,
+ "e2e_p50": 620.6,
+ "e2e_p95": 1215.04,
+ "e2e_max": 1283.68,
+ "ttft_p50": 0.14,
+ "ttft_p95": 0.18,
+ "ttft_max": 0.25,
+ "tpot_p50": 0.0462,
+ "tpot_p95": 0.1678,
+ "ar_toks_sum": 22310,
+ "ar_window": 1282.7,
+ "ar_tput_tok_s": 17.4,
+ "kvreq_p50_s": 0.052,
+ "kvreq_n": 160
+}
+lam=1.0 nonpd_perf_l1_0.json ok=40/40
+  e2e p50/p95/max = 620.6/1215.04/1283.68 s
+  TTFT p50/p95/max = 0.14/0.18/0.25 s
+  TPOT_AR p50/p95 = 0.0462/0.1678 s/tok
+  AR tokens=22310 window=1282.7s tput=17.4 tok/s
+  KVREQ p50=0.052s n=160
+{
+ "lambda": 2.0,
+ "round": "nonpd_perf_l2_0.json",
+ "ok": "40/40",
+ "img_fail": 0,
+ "e2e_p50": 626.59,
+ "e2e_p95": 1234.82,
+ "e2e_max": 1307.18,
+ "ttft_p50": 0.64,
+ "ttft_p95": 1.84,
+ "ttft_max": 2.24,
+ "tpot_p50": 0.0507,
+ "tpot_p95": 0.154,
+ "ar_toks_sum": 23124,
+ "ar_window": 1288.2,
+ "ar_tput_tok_s": 18.0,
+ "kvreq_p50_s": 0.054,
+ "kvreq_n": 160
+}
+lam=2.0 nonpd_perf_l2_0.json ok=40/40
+  e2e p50/p95/max = 626.59/1234.82/1307.18 s
+  TTFT p50/p95/max = 0.64/1.84/2.24 s
+  TPOT_AR p50/p95 = 0.0507/0.154 s/tok
+  AR tokens=23124 window=1288.2s tput=18.0 tok/s
+  KVREQ p50=0.054s n=160

@@ -1,0 +1,100 @@
+{
+ "lambda": 0.5,
+ "round": "nonpd_perf_l0_5.json",
+ "ok": "40/40",
+ "img_fail": 0,
+ "e2e_p50": 684.52,
+ "e2e_p95": 1249.4,
+ "e2e_max": 1317.43,
+ "ttft_p50": 0.14,
+ "ttft_p95": 0.17,
+ "ttft_max": 0.2,
+ "tpot_p50": 0.0517,
+ "tpot_p95": 0.0541,
+ "ar_toks_sum": 40960,
+ "ar_window": 1354.1,
+ "ar_tput_tok_s": 30.2,
+ "kvreq_p50_s": 0.042,
+ "kvreq_n": 160
+}
+lam=0.5 nonpd_perf_l0_5.json ok=40/40
+  e2e p50/p95/max = 684.52/1249.4/1317.43 s
+  TTFT p50/p95/max = 0.14/0.17/0.2 s
+  TPOT_AR p50/p95 = 0.0517/0.0541 s/tok
+  AR tokens=40960 window=1354.1s tput=30.2 tok/s
+  KVREQ p50=0.042s n=160
+{
+ "lambda": 1.0,
+ "round": "nonpd_perf_l1_0.json",
+ "ok": "40/40",
+ "img_fail": 0,
+ "e2e_p50": 694.29,
+ "e2e_p95": 1281.1,
+ "e2e_max": 1349.92,
+ "ttft_p50": 0.15,
+ "ttft_p95": 20.6,
+ "ttft_max": 22.61,
+ "tpot_p50": 0.0554,
+ "tpot_p95": 0.0686,
+ "ar_toks_sum": 40960,
+ "ar_window": 1350.6,
+ "ar_tput_tok_s": 30.3,
+ "kvreq_p50_s": 0.045,
+ "kvreq_n": 160
+}
+lam=1.0 nonpd_perf_l1_0.json ok=40/40
+  e2e p50/p95/max = 694.29/1281.1/1349.92 s
+  TTFT p50/p95/max = 0.15/20.6/22.61 s
+  TPOT_AR p50/p95 = 0.0554/0.0686 s/tok
+  AR tokens=40960 window=1350.6s tput=30.3 tok/s
+  KVREQ p50=0.045s n=160
+{
+ "lambda": 2.0,
+ "round": "nonpd_perf_l2_0.json",
+ "ok": "40/40",
+ "img_fail": 0,
+ "e2e_p50": 726.49,
+ "e2e_p95": 1307.72,
+ "e2e_max": 1378.74,
+ "ttft_p50": 0.45,
+ "ttft_p95": 38.75,
+ "ttft_max": 39.88,
+ "tpot_p50": 0.0563,
+ "tpot_p95": 0.0822,
+ "ar_toks_sum": 40960,
+ "ar_window": 1360.5,
+ "ar_tput_tok_s": 30.1,
+ "kvreq_p50_s": 0.049,
+ "kvreq_n": 160
+}
+lam=2.0 nonpd_perf_l2_0.json ok=40/40
+  e2e p50/p95/max = 726.49/1307.72/1378.74 s
+  TTFT p50/p95/max = 0.45/38.75/39.88 s
+  TPOT_AR p50/p95 = 0.0563/0.0822 s/tok
+  AR tokens=40960 window=1360.5s tput=30.1 tok/s
+  KVREQ p50=0.049s n=160
+{
+ "lambda": 4.0,
+ "round": "nonpd_perf_l4_0.json",
+ "ok": "40/40",
+ "img_fail": 0,
+ "e2e_p50": 765.61,
+ "e2e_p95": 1390.96,
+ "e2e_max": 1464.56,
+ "ttft_p50": 0.68,
+ "ttft_p95": 48.96,
+ "ttft_max": 50.1,
+ "tpot_p50": 0.0578,
+ "tpot_p95": 0.0911,
+ "ar_toks_sum": 40960,
+ "ar_window": 1436.1,
+ "ar_tput_tok_s": 28.5,
+ "kvreq_p50_s": 0.061,
+ "kvreq_n": 160
+}
+lam=4.0 nonpd_perf_l4_0.json ok=40/40
+  e2e p50/p95/max = 765.61/1390.96/1464.56 s
+  TTFT p50/p95/max = 0.68/48.96/50.1 s
+  TPOT_AR p50/p95 = 0.0578/0.0911 s/tok
+  AR tokens=40960 window=1436.1s tput=28.5 tok/s
+  KVREQ p50=0.061s n=160
