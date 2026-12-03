@@ -12,3 +12,5 @@ Run data for `docs/perf/2026-11-30/` report. Layout:
 - `bench_poisson2_034.py` — Poisson-arrival load client (interval = -ln(1-u)/lambda, u=Random(42))
 - `analyze_perf034.py` — metric derivation (e2e / TTFT / TPOT / AR throughput)
 - `prompts4.jsonl` — the 4 fixed prompts (208/391/622/836 input tokens)
+
+- `images/` — functional e2e output images (1216x832, greedy/random, PD vs non-PD cat images)
