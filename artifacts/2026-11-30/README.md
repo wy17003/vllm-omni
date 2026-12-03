@@ -2,7 +2,7 @@
 
 Run data for `docs/perf/2026-11-30/` report. Layout:
 
-- `MRv2_PD_vs_nonPD_Perf_Test_Report_2026-11-30.md` — full report (EN only)
+- report content is inlined in PR #7217 description
 - `pd_perf_c32_orig_preIE.yaml` / `nonpd_perf_c32_orig_preIE.yaml` — deploy yamls used for the run
   (final run adds `ignore_eos: true` to AR/P/D `default_sampling_params`, see report §2/§4.5)
 - `{pd,nonpd}_perf_{warm,l0_5,l1_0,l2_0,l4_0}.json` — per-request results (40 requests/round, seed 42)
